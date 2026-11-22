@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "Canada Vehicle Recalls 1975-2026: 147,328 rows"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 147,328 rows of the Transport Canada Vehicle Recalls Database (18,044 recalls, 1975 to October 2026): make, model, model year, category, defective system, notification type, units affected and the recall description. Embedded data, no scraping, pay per record."
+url: "https://apify.com/phonic_lily/canada-vehicle-recalls"
+repository-code: "https://github.com/adminglobalcostdata/canada-vehicle-recalls"
+date-released: 2026-11-22
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - canada
